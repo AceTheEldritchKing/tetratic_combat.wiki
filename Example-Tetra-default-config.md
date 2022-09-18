@@ -1,4 +1,5 @@
-```javascript{
+```javascript
+{
   "Version": 1.0,
   "attributemap": {
     "double/head_left": {
