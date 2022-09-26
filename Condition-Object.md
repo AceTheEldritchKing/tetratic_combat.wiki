@@ -8,6 +8,7 @@ improvement,
 conditions (this is a list of ConditionObjects).  
 
 # Types
+The Type of the Object dictates the use of key, value and improvement
 ## empty / no value
 This Conditions is regarded as true no matter what
 ## "module"
