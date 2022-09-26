@@ -12,8 +12,10 @@ The Type of the Object dictates the use of key, value and improvement
 ## empty / no value
 This Conditions is regarded as true no matter what
 ## "module"
-requires a key and a value to be defined as well.
-checks if the Tool in question has the module on that slot
+key is required
+It represents the Module Slot  
+value is required
+It represents the Module in the Slot
 ## "improvement"
 is true if a improvment is on the module slot and module of the key and value.
 if the module slot or module (key and value) are not set they are not checked for.
