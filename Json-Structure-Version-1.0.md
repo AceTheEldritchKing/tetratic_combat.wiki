@@ -17,5 +17,8 @@ This is a String-String Map.
 It checks for NBT key Value Combination.  
 For Tetratic the norm is to use MajorModuleSlot and MajorModule as key and value.  
 
+The Condition Object is explained here
+https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Object
+
 
 
