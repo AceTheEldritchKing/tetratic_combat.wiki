@@ -1,18 +1,18 @@
-[Java Implementation](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/Condition.java )    
+[Java Implementation](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/Condition.java ) 
+# Overview
+   The Condition Object allows to set animation behind other conditions than just one Major Module
+   It is required. If no type is set the Condition is regarded as true and only the subconditions and its own config play a role.
+   If a Subcondition has a valid config and is true the config of the subcondition takes priority.
+   
+  
+# Structure
 The ConditionObject has the following Attributes:  
-type,  
-key,  
-value,  
-improvement,  
-[config](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Config),   
-conditions (this is a list of ConditionObjects).  
-
-
-A Condition Object Checks for Conditions and if the Condition is true applies the supplied [config](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Config) to the item.  
-
-If other conditions are defined in this condition Object they have Priority.
-This means they IF they have a valid config their config is used, not this config in this Condition Object.  
-
+* type, 
+* key,  
+* value,
+* improvement, 
+* [config](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Config), 
+* conditions (this is a list of ConditionObjects). 
 # Types
 The Type dictates what kind of Condition is checked against.
 ## empty / no value
