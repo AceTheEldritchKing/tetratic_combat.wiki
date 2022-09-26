@@ -9,8 +9,8 @@
 * scaleZ
 * attributes
 ## Scale
-The Scale values are optional values to apply a Scale ontop of the weaponRenderer so the Weapon apears bigger.  
-This was implemented so bigger Weapons like Spears did not look too out of place.  
+The scale values are optional values to apply a scale ontop of the ItemRenderer so the weapon apears bigger.  
+This was implemented so bigger weapons like spears did not look too out of place.  
 ## Attributes  
-The Attributes are the same as BetterCombats Attributes in its Json Files  
+The attributes are the same as BetterCombats attributes in its Json files  
 https://github.com/ZsoltMolnarrr/BetterCombat#custom-attributes
