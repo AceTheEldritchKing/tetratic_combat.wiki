@@ -42,15 +42,4 @@ If a improvement is true it checks its list of Condition Objects.
 if one of these Objects returns true and has a valid config this config is used, otherwise the config of this Condition is used.  
 This allows for complex Conditions with all Module and Improvment combinations possible.  
 
-The config has 4 values at the Moment.  
-scaleX  
-scaleY  
-scaleZ  
-attributes  
-
-the 3 Scale values are optional and used for tetratics custom Weaponscalling.  
-the Attributes are the same as BetterCombats Attributes in its Json Files  
-https://github.com/ZsoltMolnarrr/BetterCombat  
-
-
 
