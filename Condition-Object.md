@@ -7,14 +7,13 @@ improvement,
 [config](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Config),   
 conditions (this is a list of ConditionObjects).  
 
-There are currently 3 values for the type.
-empty/no value supplied
+# Types
+## empty / no value
 This Conditions is regarded as true no matter what
-module
+## "module"
 requires a key and a value to be defined as well.
 checks if the Tool in question has the module on that slot
-improvement
-requires improvement, key and value are optional
+## "improvement"
 is true if a improvment is on the module slot and module of the key and value.
 if the module slot or module (key and value) are not set they are not checked for.
 
