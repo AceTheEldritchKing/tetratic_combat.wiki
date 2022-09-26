@@ -10,8 +10,7 @@
   }
 }
 ```
-Java Object:
-https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/JSONFormat.java
+[Java Implementation](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/JSONFormat.java)   
 
 First the Version has to be classified.  
 For the moment only Version 1.0 exists.  
