@@ -1,5 +1,5 @@
 # Overview
-  The Config Object is supposed to tell the what type of configuration is applied
+  The config object is supposed to tell the what type of configuration is applied
   It supplies a BetterCombat configuration and some additional optional values.
   The [java Implementation](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/ExpandedContainer.java) can be found here.  
 
