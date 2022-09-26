@@ -15,7 +15,7 @@ The ConditionObject has the following Attributes:
 * conditions (this is a list of ConditionObjects). 
 # Types
 The Type dictates what kind of Condition is checked against.
-## Empy / no value / default handling
+## Empty / no value / default handling
 This Conditions is regarded as true no matter what
 ## "module"
 **key** is required  
