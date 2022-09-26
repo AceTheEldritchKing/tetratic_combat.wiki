@@ -1,5 +1,5 @@
-[Java Implementation] (https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/ExpandedContainer.java )    
-   
+[Java Implementation](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/ExpandedContainer.java)    
+
 The config has 4 optional values at the moment.
 scaleX
 scaleY
