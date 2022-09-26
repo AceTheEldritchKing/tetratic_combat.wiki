@@ -14,7 +14,7 @@
   "attributemap":{
     "module/slot": {
       "module/key": {
-        [ConditionObject](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Object)
+        ConditionObject
       }
     }
   }
