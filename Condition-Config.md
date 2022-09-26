@@ -1,15 +1,16 @@
-[Java Implementation](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/ExpandedContainer.java)    
+# Overview
+  The Config Object is supposed to tell the what type of configuration is applied
+  It supplies a BetterCombat configuration and some additional optional values.
+  The [java Implementation](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/ExpandedContainer.java) can be found here.  
 
-The config has 4 optional values at the moment.
-scaleX
-scaleY
-scaleZ
-attributes
-
-the 3 Scale values are optional and used for Tetratics custom weaponscaling.  
-These will affect the size of the Weapon in question dynamicly working perfectly fine with Texturepacks.  
-This is implented because some weapons ( like spears )  looked ridiculus if not upsized with animations.  
-  
-  
+# Structure
+* scaleX
+* scaleY
+* scaleZ
+* attributes
+## Scale
+The Scale values are optional values to apply a Scale ontop of the WeaponRenderer so the Weapon apears bigger.  
+This was implemented so bigger Weapons like Spears did not look too out of Place.  
+## Attributes  
 The Attributes are the same as BetterCombats Attributes in its Json Files  
 https://github.com/ZsoltMolnarrr/BetterCombat#custom-attributes
