@@ -10,7 +10,7 @@ Tetratic Combat Wiki
   <li>Examples
     <ul>
       <li><a href="https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Examples-Improvement-based-Animation">Improvement Based</a></li>
-      <li><a href="https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Example-AoF-Config">Art of Forging Config</a></li>
+      <li><a href="https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Example-second-Module-based-Animations">Submodule Based</a></li>
       <li><a href="https://github.com/AceTheEldritchKing/tetratic_combat/raw/main/example_datapack.zip">Example Datapack</a></li>
     </ul>
   </li>
