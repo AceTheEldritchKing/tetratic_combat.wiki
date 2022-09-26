@@ -1,10 +1,16 @@
-Test
+Tetratic Combat Wiki
 
 <ul>
-  <li>Top level page
+  <li>Documentation
     <ul>
       <li>Sub-page</li>
       <li>Sub-page two</li>
     </ul>
-</li>
+  </li>
+  <li>Examples
+    <ul>
+      <li>Sub-page</li>
+      <li>Sub-page two</li>
+    </ul>
+  </li>
 </ul>
