@@ -1,4 +1,4 @@
-This Config Object is the same as the Java Object
+This Config Object is the same as the Java Object  
 https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/ExpandedContainer.java
    
    
@@ -13,5 +13,5 @@ These will affect the size of the Weapon in question dynamicly working perfectly
 This is implented because some weapons ( like spears )  looked ridiculus if not upsized with animations.  
   
   
-The Attributes are the same as BetterCombats Attributes in its Json Files
+The Attributes are the same as BetterCombats Attributes in its Json Files  
 https://github.com/ZsoltMolnarrr/BetterCombat#custom-attributes
