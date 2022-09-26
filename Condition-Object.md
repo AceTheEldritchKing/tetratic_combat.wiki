@@ -1,4 +1,4 @@
-[Java Object](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/Condition.java ) 
+[Java Object](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/Condition.java )    
 The ConditionObject has the following Attributes:  
 type,  
 key,  
