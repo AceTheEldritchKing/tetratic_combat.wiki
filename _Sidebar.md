@@ -9,7 +9,7 @@ Tetratic Combat Wiki
   </li>
   <li>Examples
     <ul>
-      <li><a href="https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Examples-Tetra-default-config">Tetra Config</a></li>
+      <li><a href="https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Examples-Tetra-default-config">Improvement Based</a></li>
       <li><a href="https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Example-AoF-Config">Art of Forging Config</a></li>
       <li><a href="https://github.com/AceTheEldritchKing/tetratic_combat/raw/main/example_datapack.zip">Example Datapack</a></li>
     </ul>
