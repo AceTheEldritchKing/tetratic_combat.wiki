@@ -14,7 +14,7 @@ The Condition Object has the following attributes:
 * [config](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Config), 
 * conditions (this is a list of ConditionObjects). 
 # Types
-The Type dictates what kind of condition is checked against.
+The type dictates what kind of condition is checked against.
 ## Empty / no value / default handling
 This conditions is regarded as true no matter what
 ## "module"
