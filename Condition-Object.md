@@ -1,0 +1,1 @@
+This Page Explains how the Condition Object works
