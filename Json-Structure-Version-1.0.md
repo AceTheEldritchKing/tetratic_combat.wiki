@@ -6,7 +6,7 @@
 &nbsp; Currently just put 1.0 in there as no other handler exists.  
 **Attributemap**:  
 &nbsp; This map is a String(Slot) String(Module) [Condition Object](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Object) map.  
-&nbsp; In practice this means the major module slot comes first, then the minor module slot and then the Condition Object.  
+&nbsp; In practice this means the major module slot comes first, then the minor module slot and then the [Condition Object](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Object).  
 &nbsp; Here is a good [example](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/resources/data/tetratic/configs/aof.json) of the AoF config.
 ```javascript
 {
@@ -14,7 +14,7 @@
   "attributemap":{
     "module/slot": {
       "module/key": {
-        ConditionObject
+        [ConditionObject](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Object)
       }
     }
   }
