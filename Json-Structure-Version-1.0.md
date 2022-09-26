@@ -10,6 +10,9 @@
   }
 }
 ```
+This javaclass is the Same as the Json structure 1.0  
+https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/JSONFormat.java
+
 First the Version has to be classified.  
 For the moment only Version 1.0 exists.  
 After that the attribtemap has to be filled.  
