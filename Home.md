@@ -5,4 +5,6 @@ Here you can learn and look at examples of how to integrate your Tetra Addon wit
 
 The Json Configs Files have to be in data/tetratic/configs/any-name.json
 
-Example Datapack (thanks @Panda): https://github.com/AceTheEldritchKing/tetratic_combat/raw/main/example_datapack.zip
+[How the Json needs to be build](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Json-Structure-Version-1.0)
+
+[Example Datapack (thanks @Panda)](https://github.com/AceTheEldritchKing/tetratic_combat/raw/main/example_datapack.zip)
