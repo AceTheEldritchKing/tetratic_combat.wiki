@@ -1,5 +1,5 @@
 # Overview
-   The Condition Object allows to set animation behind other conditions than just one Major Module
+   The Condition Object allows to set animation behind other conditions than just one Major-Module
    It is required. If no type is set the condition is regarded as true and only the subconditions and its own config play a role.
    If a subcondition has a valid config and is true the config of the subcondition takes priority.
    The [java implementation](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/Condition.java) can be found here.
