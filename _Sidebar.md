@@ -4,7 +4,7 @@ Tetratic Combat Wiki
   <li>Documentation
     <ul>
       <a href="https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Json-Structure-Version-1.0">Json Version 1.0</a>
-      <li>https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Object</li>
+      <li>"https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Object"</li>
     </ul>
   </li>
   <li>Examples
