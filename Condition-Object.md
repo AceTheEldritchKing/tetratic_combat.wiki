@@ -7,7 +7,7 @@
   
 # Structure
 The ConditionObject has the following Attributes:  
-* type, 
+* [type](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Object#types), 
 * key,  
 * value,
 * improvement, 
