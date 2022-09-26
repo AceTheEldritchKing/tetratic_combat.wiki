@@ -1,10 +1,10 @@
-[Java Object](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/Condition.java )    
+[Java Implementation](https://github.com/AceTheEldritchKing/tetratic_combat/blob/main/src/main/java/smartin/tetraticcombat/ItemResolver/Condition.java )    
 The ConditionObject has the following Attributes:  
 type,  
 key,  
 value,  
 improvement,  
-config,   
+[config](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Config),   
 conditions ( this is a list).  
 
 There are currently 3 values for the type.
@@ -22,5 +22,4 @@ If a improvement is true it checks its list of Condition Objects.
 if one of these Objects returns true and has a valid config this config is used, otherwise the config of this Condition is used.
 This allows for complex Conditions with all Module and Improvment combinations possible.  
 
-The Config Object is explained here  
-https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Config
+[Config Object](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Config)
