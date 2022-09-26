@@ -5,7 +5,7 @@ key,
 value,  
 improvement,  
 [config](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Config),   
-conditions ( this is a list).  
+conditions (this is a list of ConditionObjects).  
 
 There are currently 3 values for the type.
 empty/no value supplied
