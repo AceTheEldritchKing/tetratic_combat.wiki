@@ -28,9 +28,11 @@ It represents the Module in the Slot
 **key** is optional 
 It represents the Module Slot    
 **value** is optional 
+[Example](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Examples-Improvement-based-Animation)
 It represents the Module in the Slot  
 **improvement** is required  
 It represents the key of the improvement.  
 If a slot or/and module are set it only checks on these conditions.  
+[Example](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Example-second-Module-based-Animations)
 
 [Config Object](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Config)
