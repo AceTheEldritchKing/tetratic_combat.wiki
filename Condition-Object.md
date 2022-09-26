@@ -34,4 +34,4 @@ It represents the key of the improvement.
 If a slot or/and module are set it only checks on these conditions.  
 [Example](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Examples-Improvement-based-Animation)   
 
-[Config Object](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Config)
+# [Config Object](https://github.com/AceTheEldritchKing/tetratic_combat/wiki/Condition-Config)
