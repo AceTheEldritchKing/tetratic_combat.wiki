@@ -1,0 +1,1 @@
+This Page is about the Config part of the Condition Object.
