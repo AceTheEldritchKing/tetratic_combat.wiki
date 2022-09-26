@@ -14,7 +14,7 @@ If other conditions are defined in this condition Object they have Priority.
 This means they IF they have a valid config their config is used, not this config in this Condition Object.  
 
 # Types
-The Type of the Object dictates the use of key, value and improvement
+The Type dictats what kind of Condition is checked against.
 ## empty / no value
 This Conditions is regarded as true no matter what
 ## "module"
